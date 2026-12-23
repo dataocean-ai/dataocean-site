@@ -10,7 +10,7 @@
 <meta property="og:title" content="데이터오션 | DATAOCEAN">
 <meta property="og:description" content="데이터의 바다에서 AI의 내일을 만듭니다. 데이터·AI 기반 AI 소프트웨어 개발 전문 기업, 주식회사 데이터오션.">
 <meta property="og:locale" content="ko_KR">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%230A192F'/%3E%3Cpath d='M8 16.5c4-4 8-4 12 0s8 4 12 0' fill='none' stroke='%2338BDF8' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpath d='M8 23.5c4-4 8-4 12 0s8 4 12 0' fill='none' stroke='%23ffffff' stroke-width='2.8' stroke-linecap='round' opacity='.9'/%3E%3Ccircle cx='30' cy='11' r='2' fill='%2338BDF8'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="logo.png">
 <style>
   /* ===== Base ===== */
   :root{
@@ -136,10 +136,10 @@
     box-shadow:0 18px 40px -24px rgba(0,0,0,.55);
   }
   .header-inner{height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:24px}
-  .brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:#fff;flex-shrink:0}
-  .brand-mark{width:38px;height:38px;filter:drop-shadow(0 6px 14px rgba(56,189,248,.35))}
-  .brand-name{display:flex;flex-direction:column;line-height:1.05;font-size:1.08rem;font-weight:800;letter-spacing:.095em}
-  .brand-name small{margin-top:5px;font-size:.56rem;font-weight:700;letter-spacing:.34em;color:rgba(125,211,252,.85)}
+  .brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff;flex-shrink:0}
+  .brand-logo{display:block;height:40px;width:auto;filter:drop-shadow(0 6px 14px rgba(56,189,248,.32))}
+  .brand-name{display:flex;flex-direction:column;line-height:1.05;font-size:1.04rem;font-weight:800;letter-spacing:.02em}
+  .brand-name small{margin-top:5px;font-size:.56rem;font-weight:700;letter-spacing:.3em;color:rgba(125,211,252,.85)}
   .nav{display:flex;align-items:center;gap:36px}
   .nav-link{
     position:relative;padding:6px 0;text-decoration:none;
@@ -537,11 +537,11 @@
   /* ===== Footer ===== */
   .site-footer{background:var(--navy-950);border-top:1px solid rgba(125,211,252,.1);padding:32px 0}
   .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:18px 28px;flex-wrap:wrap}
-  .footer-brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
-  .footer-brand svg{width:32px;height:32px}
-  .footer-brand-name{display:flex;flex-direction:column;line-height:1.15}
-  .footer-brand-name strong{font-size:.95rem;font-weight:800;letter-spacing:.095em}
-  .footer-brand-name span{margin-top:3px;font-size:.7rem;color:rgba(160,196,226,.68);letter-spacing:.02em}
+  .footer-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+  .footer-logo{display:block;height:36px;width:auto;filter:drop-shadow(0 4px 10px rgba(56,189,248,.22))}
+  .footer-brand-name{display:flex;flex-direction:column;line-height:1.2}
+  .footer-brand-name strong{font-size:.95rem;font-weight:800;letter-spacing:.04em}
+  .footer-brand-name span{margin-top:3px;font-size:.7rem;color:rgba(160,196,226,.68);letter-spacing:.04em}
   .footer-nav{display:flex;align-items:center;gap:24px}
   .footer-nav a{font-size:.84rem;color:rgba(203,222,240,.62);text-decoration:none;transition:color .2s}
   .footer-nav a:hover{color:#fff}
@@ -594,9 +594,9 @@
   }
   @media (max-width:640px){
     .container{width:calc(100% - 40px)}
-    .brand-mark{width:34px;height:34px}
-    .brand-name{font-size:1rem}
-    .brand-name small{letter-spacing:.28em}
+    .brand-logo{height:34px}
+    .brand-name{font-size:.96rem}
+    .brand-name small{letter-spacing:.24em}
     .hero{padding:110px 0 96px;min-height:auto}
     .hero-glow.g1{width:380px;height:380px;top:-140px;right:-160px}
     .hero h1{margin-top:22px}
@@ -653,20 +653,8 @@
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
     <a href="#top" class="brand" aria-label="데이터오션 DATAOCEAN 홈으로 이동">
-      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
-        <defs>
-          <linearGradient id="brandGradHeader" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#7DD3FC"/>
-            <stop offset=".55" stop-color="#38BDF8"/>
-            <stop offset="1" stop-color="#0284C7"/>
-          </linearGradient>
-        </defs>
-        <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#brandGradHeader)"/>
-        <path d="M8 16.5c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="#04182A" stroke-width="2.8" stroke-linecap="round"/>
-        <path d="M8 23.5c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="#04182A" stroke-width="2.8" stroke-linecap="round" opacity=".55"/>
-        <circle cx="30" cy="11" r="2" fill="#04182A"/>
-      </svg>
-      <span class="brand-name">DATAOCEAN<small>데이터오션</small></span>
+      <img class="brand-logo" src="logo.png" alt="데이터오션 로고" width="677" height="381">
+      <span class="brand-name">데이터오션<small>AI SOFTWARE &amp; DATA</small></span>
     </a>
 
     <nav class="nav" id="primaryNav" aria-label="주요 메뉴">
@@ -1039,22 +1027,10 @@
 <footer class="site-footer">
   <div class="container footer-inner">
     <a href="#top" class="footer-brand" aria-label="데이터오션 DATAOCEAN 홈으로 이동">
-      <svg viewBox="0 0 40 40" aria-hidden="true">
-        <defs>
-          <linearGradient id="brandGradFooter" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#7DD3FC"/>
-            <stop offset=".55" stop-color="#38BDF8"/>
-            <stop offset="1" stop-color="#0284C7"/>
-          </linearGradient>
-        </defs>
-        <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#brandGradFooter)"/>
-        <path d="M8 16.5c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="#04182A" stroke-width="2.8" stroke-linecap="round"/>
-        <path d="M8 23.5c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="#04182A" stroke-width="2.8" stroke-linecap="round" opacity=".55"/>
-        <circle cx="30" cy="11" r="2" fill="#04182A"/>
-      </svg>
+      <img class="footer-logo" src="logo.png" alt="데이터오션 로고" width="677" height="381">
       <span class="footer-brand-name">
-        <strong>DATAOCEAN</strong>
-        <span>주식회사 데이터오션</span>
+        <strong>주식회사 데이터오션</strong>
+        <span>DATAOCEAN · AI Software &amp; Data</span>
       </span>
     </a>
 
